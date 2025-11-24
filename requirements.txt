@@ -1,0 +1,33 @@
+# Core ML & HuggingFace
+torch==2.7.0               # PyTorch (CPU/GPU - install via official command for CUDA)
+transformers==4.57.1      # Hugging Face Transformers (model loading / training). 
+datasets==4.4.1           # Hugging Face Datasets (optional but useful)
+sentence-transformers==5.1.2  # for easy embeddings & retrieval helpers (optional)
+
+# Data science & classical ML
+numpy==1.26.4
+pandas<2.3
+scikit-learn==1.7.2
+
+# Retrieval / indexing
+faiss-cpu==1.12.0         # CPU FAISS (use faiss-gpu if you have GPU + CUDA)
+# if you want GPU FAISS replace with appropriate faiss-gpu package installed via conda/pip with matching CUDA
+
+# PDF / data extraction
+pdfplumber==0.11.8
+camelot-py==1.0.9         # table extraction (text-based PDFs only)
+
+# Utilities
+tqdm>=4.66.3
+joblib==1.3.2
+pyyaml==6.0
+python-dotenv==1.0.0      # optional: manage env vars
+
+# Dev / notebook
+jupyterlab==4.1.1
+matplotlib==3.8.2
+seaborn==0.12.2
+
+# Optional but useful
+huggingface_hub>=0.34.0,<1.0
+accelerate<1.22.0
